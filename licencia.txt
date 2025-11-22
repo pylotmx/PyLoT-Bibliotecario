@@ -1,0 +1,20 @@
+ACUERDO DE LICENCIA DE USUARIO FINAL (EULA) PARA PyLoT 2025
+
+IMPORTANTE: LEA DETENIDAMENTE ESTE ACUERDO ANTES DE INSTALAR EL SOFTWARE.
+
+1. CONCESIÓN DE LICENCIA
+Este programa ("PyLoT 2025") se distribuye como software gratuito (Freeware) para uso personal y comercial. Se le permite instalar y utilizar este software en cualquier número de computadoras sin coste alguno.
+
+2. PRIVACIDAD Y DATOS
+PyLoT 2025 funciona de manera 100% local. El software NO recopila, almacena, ni envía sus archivos, contraseñas o metadatos a servidores externos ni a la nube. Toda la organización de archivos ocurre estrictamente dentro de su disco duro.
+
+3. RENUNCIA DE GARANTÍA
+ESTE SOFTWARE SE PROPORCIONA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO, EXPRESA O IMPLÍCITA. EL DESARROLLADOR NO GARANTIZA QUE EL SOFTWARE ESTÉ LIBRE DE ERRORES O QUE FUNCIONE SIN INTERRUPCIONES.
+
+4. LIMITACIÓN DE RESPONSABILIDAD
+EN NINGÚN CASO EL AUTOR O LOS DESARROLLADORES SERÁN RESPONSABLES DE CUALQUIER DAÑO ESPECIAL, INCIDENTAL, INDIRECTO O CONSECUENTE (INCLUYENDO, SIN LIMITACIÓN, DAÑOS POR PÉRDIDA DE DATOS O ARCHIVOS) QUE SURJAN DEL USO O LA INCAPACIDAD DE USO DE ESTE SOFTWARE. USTED UTILIZA LA FUNCIÓN DE "MOVER" Y "ORGANIZAR" ARCHIVOS BAJO SU PROPIO RIESGO.
+
+5. PROPIEDAD INTELECTUAL
+El nombre "PyLoT" y el código fuente subyacente son propiedad intelectual del autor. No está permitido realizar ingeniería inversa para vender o redistribuir este producto bajo otro nombre comercial sin permiso explícito.
+
+AL INSTALAR ESTE SOFTWARE, USTED ACEPTA TODOS LOS TÉRMINOS DE ESTE ACUERDO.
